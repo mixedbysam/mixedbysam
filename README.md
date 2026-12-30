@@ -1,18 +1,24 @@
 # Sam Polizzi
 
-**Audio engineer & producer  /  Voiceover, audio post and AI voice evaluation**
+**Music production & mixing · AI voice generation & direction**
 
-[Listen to my work](https://mixedbysam.com/#work) · [Full music credits](https://muso.ai/profile/9a8a1177-935f-4c04-abc8-1802d3f605f9) · [Connect on LinkedIn](https://www.linkedin.com/in/sam-polizzi/)
+[Listen to my mixes](https://mixedbysam.com/#work) · [Hear my AI voice demo](#one-script-three-passes) · [Music credits](https://muso.ai/profile/9a8a1177-935f-4c04-abc8-1802d3f605f9) · [LinkedIn](https://www.linkedin.com/in/sam-polizzi/)
 
-I’m an audio engineer with over 20 years in the studio and extensive experience recording, producing, editing and mixing voiceovers. I also edit audiobooks and podcasts and mix records in stereo and Dolby Atmos.
+I’ve spent over 20 years in the studio producing records, mixing music and recording voiceovers. Whether it’s a lead vocal or a generated voice, I’m listening for the moment I believe the person behind the mic.
 
-As an adjunct professor at Nazareth, I teach students how to record, edit and mix in Pro Tools.
+## Music production & mixing
 
-**Audio for picture** · I mixed audio for eBay Motors, Instant Pot and *The Song*. I also composed music for Instant Pot and *The Song*.
+I mix in stereo and Dolby Atmos. My Dolby Atmos work includes tracks from *The Best of Nickelback, Vol. 1* and Daughtry’s “Artificial.” I also have an engineering credit on Chaka Khan’s “Cool You Down” featuring Sia. Other credits include Lou Gramm and Snoop Dogg.
 
-**Music** · My Dolby Atmos work includes tracks from *The Best of Nickelback, Vol. 1* and Daughtry’s “Artificial.” I also have an engineering credit on Chaka Khan’s “Cool You Down” featuring Sia. Other credits include Lou Gramm and Snoop Dogg.
+I mixed audio for eBay Motors, Instant Pot and *The Song*, and composed music for Instant Pot and *The Song*.
 
-## Listen · One script, three passes
+**How I approach a vocal stack** · I want the doubles to land together without losing the sound of several people singing. In the Pro Tools workflow I’m testing, the lead guides timing and each harmony gets its own tuned pitch reference. I check one group at a time against the lead before committing the edits.
+
+## AI voice generation & direction
+
+I record, produce, edit and mix voiceovers, and edit audiobooks and podcasts. With generated speech, I use the same approach I teach my Pro Tools students at Nazareth. Listen to the whole performance first. Then decide what you can fix in the edit and what needs another take.
+
+### One script, three passes
 
 **0:00** Added hum · **0:09** Cleaned and tightened · **0:18** Conversational retake
 
@@ -76,7 +82,3 @@ I’d compare the processed and original takes at the same level. If the noise i
 Cut a breath out of a sentence. Listen once with the gap closed, then again with a little room tone in its place. Hide the waveform and play both versions for someone else. Ask them where the speaker sounded rushed. That’s usually a better way to explain the value of a pause than pointing at the screen.
 
 </details>
-
-## In development · Pro Tools vocal prep
-
-I’m testing an AI-assisted workflow for stacked background vocals. The lead guides the timing, but each harmony needs its own tuned pitch reference. I’m working one group at a time so I can hear what the alignment is doing to the blend before I commit the edits.
