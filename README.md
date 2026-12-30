@@ -2,13 +2,15 @@
 
 **Audio engineer & producer  /  Voiceover, audio post and AI voice evaluation**
 
-[Listen to my work](https://www.mixedbysam.com/) · [Full music credits](https://muso.ai/profile/9a8a1177-935f-4c04-abc8-1802d3f605f9) · [Connect on LinkedIn](https://www.linkedin.com/in/sam-polizzi/)
+[Listen to my work](https://mixedbysam.com/#work) · [Full music credits](https://muso.ai/profile/9a8a1177-935f-4c04-abc8-1802d3f605f9) · [Connect on LinkedIn](https://www.linkedin.com/in/sam-polizzi/)
 
-I’ve spent over 20 years working in audio. I record, produce, edit and mix voiceovers, edit audiobooks and podcasts, and mix records in stereo and Dolby Atmos. I’m also an adjunct professor at Nazareth, where I teach students how to record, edit and mix in Pro Tools.
+I’m an audio engineer with over 20 years in the studio and extensive experience recording, producing, editing and mixing voiceovers. I also edit audiobooks and podcasts and mix records in stereo and Dolby Atmos.
+
+As an adjunct professor at Nazareth, I teach students how to record, edit and mix in Pro Tools.
 
 **Audio for picture** · I mixed audio for eBay Motors, Instant Pot and *The Song*. I also composed music for Instant Pot and *The Song*.
 
-**Music** · I mixed tracks from Nickelback’s *Greatest Hits* in Dolby Atmos. Other credits include Daughtry, Lou Gramm, Sia and Snoop Dogg.
+**Music** · My Dolby Atmos work includes tracks from *The Best of Nickelback, Vol. 1* and Daughtry’s “Artificial.” I also have an engineering credit on Chaka Khan’s “Cool You Down” featuring Sia. Other credits include Lou Gramm and Snoop Dogg.
 
 ## A voice can sound great and still miss the joke
 
