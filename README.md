@@ -5,7 +5,7 @@
 
 I’ve spent over 20 years making records and mixing audio for picture. I work in stereo and Dolby Atmos out of Rochester, NY, and I teach college students how to record, edit and mix in Pro Tools.
 
-A lot of my job comes down to hearing why something feels off and figuring out how to explain it to the person on the other side of the glass. I use that same skill when I’m working with AI voices.
+I have extensive experience recording, producing, editing and mixing voiceovers. A lot of my job comes down to hearing why something feels off and figuring out how to explain it to the person on the other side of the glass. I use that same skill when I’m working with AI voices.
 
 ## What I listen for in an AI voice
 
@@ -39,5 +39,5 @@ I’m testing a workflow that processes one group at a time so I can check the b
 
 ## Selected work
 
-- **Music** · I mixed 19 songs from Nickelback’s *Greatest Hits* in Dolby Atmos. Other credits include Daughtry, Lou Gramm, Sia and Snoop Dogg.
+- **Music** · I mixed tracks from Nickelback’s *Greatest Hits* in Dolby Atmos. Other credits include Daughtry, Lou Gramm, Sia and Snoop Dogg.
 - **Audio for picture** · I mixed audio for eBay Motors, Instant Pot and *The Song*. I also composed music for Instant Pot and *The Song*.
