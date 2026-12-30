@@ -12,7 +12,24 @@ As an adjunct professor at Nazareth, I teach students how to record, edit and mi
 
 **Music** · My Dolby Atmos work includes tracks from *The Best of Nickelback, Vol. 1* and Daughtry’s “Artificial.” I also have an engineering credit on Chaka Khan’s “Cool You Down” featuring Sia. Other credits include Lou Gramm and Snoop Dogg.
 
-## A voice can sound great and still miss the joke
+## Listen · The final mix, in 18 seconds
+
+**0:00 Original timing + added hum**　 /　 **0:09 Cleaned and tightened**
+
+https://github.com/user-attachments/assets/7690548b-f7a3-4b2c-a4b3-d0e65275381a
+
+Listen to the space after “mix” and then after “final.” The first pause slows the story down. The second gives the joke a chance to land.
+
+<details>
+<summary><strong>How the comparison was made</strong></summary>
+
+This is a controlled demo made with AI-generated narration and automated editing. Both passes use the same take at the same speech gain. The first adds simulated electrical hum. The second applies narrow notch filters at 60 and 120 Hz to that noisy recording and trims 720 milliseconds from the gap after “mix.” The pause before “Inside” stays intact.
+
+**Transcript** · I asked the engineer if we could hear one more version of the mix. He opened a folder called final. Inside were sixty more folders.
+
+</details>
+
+## Directing an AI voice
 
 I was editing a comedy reel about studio gear. The AI narrator got every word right, but the pitch dropped at the end of a line about receipts. You could hear the punchline coming.
 
