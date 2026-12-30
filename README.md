@@ -1,43 +1,61 @@
 # Sam Polizzi
 
-**Mixing engineer · Producer · Educator**  
-[Listen to my work](https://www.mixedbysam.com/) · [Recording credits](https://muso.ai/profile/9a8a1177-935f-4c04-abc8-1802d3f605f9) · [LinkedIn](https://www.linkedin.com/in/sam-polizzi/)
+**Audio engineer & producer  /  Voiceover, audio post and AI voice evaluation**
 
-I’ve spent over 20 years making records and mixing audio for picture. I work in stereo and Dolby Atmos out of Rochester, NY, and I teach college students how to record, edit and mix in Pro Tools.
+[Listen to my work](https://www.mixedbysam.com/) · [Full music credits](https://muso.ai/profile/9a8a1177-935f-4c04-abc8-1802d3f605f9) · [Connect on LinkedIn](https://www.linkedin.com/in/sam-polizzi/)
 
-I have extensive experience recording, producing, editing and mixing voiceovers. A lot of my job comes down to hearing why something feels off and figuring out how to explain it to the person on the other side of the glass. I use that same skill when I’m working with AI voices.
+I’ve spent over 20 years working in audio. I record, produce, edit and mix voiceovers, edit audiobooks and podcasts, and mix records in stereo and Dolby Atmos. I’m also an adjunct professor at Nazareth, where I teach students how to record, edit and mix in Pro Tools.
 
-## What I listen for in an AI voice
+**Audio for picture** · I mixed audio for eBay Motors, Instant Pot and *The Song*. I also composed music for Instant Pot and *The Song*.
 
-I was cutting a comedy reel about studio gear, and the narrator had a line about receipts. The words were right. The pitch dropped at the end, and suddenly the joke wasn’t as funny. I wanted it to sound like an ordinary fact.
+**Music** · I mixed tracks from Nickelback’s *Greatest Hits* in Dolby Atmos. Other credits include Daughtry, Lou Gramm, Sia and Snoop Dogg.
 
-Here’s how I’d direct the next take.
+## A voice can sound great and still miss the joke
 
-> Say the part about the receipts like you’re telling somebody where you left your keys. Keep the pace the same and stay level through the last word. Let the picture do the work.
+I was editing a comedy reel about studio gear. The AI narrator got every word right, but the pitch dropped at the end of a line about receipts. You could hear the punchline coming.
 
-I’d match the levels and play both takes against the same cut, starting one line earlier. If the read works, I’ll solo the voice and check the edit, the breath and the tail of the last word.
+I wanted the narrator to sound like he had no idea it was funny. Here’s how I’d give that note.
+
+> Say it like you’re telling somebody where you left your keys. Keep the pace the same. Stay level through “receipts” and let the picture do the work.
+
+For the next pass, I’d keep the voice and the cut fixed, match the playback levels and start a line earlier. The take I’d keep is the one that leaves room for the reaction shot.
+
+## Inside a voice session
 
 <details>
-<summary><strong>How I turn listening notes into fixes</strong></summary>
+<summary><strong>Voice design · Turning “make it warmer” into a useful revision</strong></summary>
 
-| What I hear | What I check | First fix I’d try |
-| --- | --- | --- |
-| A word sounds clipped | Is the consonant missing in the source or just in the edit? | Extend the edit if it’s there. Request a pickup if it’s missing. |
-| A pickup sounds like a different speaker | Compare vowel tone, room sound and mic distance at matched levels. | Regenerate a longer phrase that includes the lead-in. |
-| A metallic tail follows an S | Listen dry, then bring the processing back one stage at a time. | Adjust the first stage where it appears. If it’s in the source, compare another take. |
+I’d ask the client to point to a moment where the voice already feels right. Then I’d play two short versions of the same line. In one, I’d ease up on the delivery and leave a little more space between thoughts. In the other, I’d keep the performance and soften the upper mids. That tells us whether we’re talking about the person or the sound of the recording before we change a whole chapter.
 
 </details>
 
-## What I’m building in Pro Tools
+<details>
+<summary><strong>Source preparation · Choosing clean speech for a voice model</strong></summary>
 
-I’m using AI to help build and test tools for session prep and vocal editing. One problem I keep running into is that a stack of background vocals needs two different guides.
+For an authorized voice sample, I’d save the original and work from a copy. I’d pick passages with one speaker, consistent mic distance and no music or overlapping dialogue. I’d listen for clipping, room reflections and changes in background noise before doing any cleanup.
 
-- **Timing** follows the lead vocal so the consonants land together.
-- **Pitch** follows the tuned vocal for each harmony so the doubles keep their own notes.
+I’d compare the processed and original takes at the same level. If the noise is gone but the ends of words sound watery, I’d back off the processing or choose another passage.
 
-I’m testing a workflow that processes one group at a time so I can check the blend before committing the edits. I still want to hear a group of people singing.
+</details>
 
-## Selected work
+<details>
+<summary><strong>Quality review · Three sample notes an editor can act on</strong></summary>
 
-- **Music** · I mixed tracks from Nickelback’s *Greatest Hits* in Dolby Atmos. Other credits include Daughtry, Lou Gramm, Sia and Snoop Dogg.
-- **Audio for picture** · I mixed audio for eBay Motors, Instant Pot and *The Song*. I also composed music for Instant Pot and *The Song*.
+| What I hear | Decision | How I’d check the fix |
+| --- | --- | --- |
+| The last consonant disappears at a cut. | Extend the edit if the sound is in the original. Otherwise, request a pickup. | Play it into the following word at normal speed. |
+| The speaker’s tone changes halfway through a sentence. | Compare the vowels on either side. Regenerate the phrase with its lead-in if the voice changes at the splice. | Listen through the whole sentence without watching the edit point. |
+| An S has a metallic tail. | Bypass processing and bring it back one stage at a time. If it’s in the raw generation, compare another take. | Check the S and the vowel after it, soloed and in the mix. |
+
+</details>
+
+<details>
+<summary><strong>Teaching · A quick Pro Tools exercise for spotting a bad edit</strong></summary>
+
+Cut a breath out of a sentence. Listen once with the gap closed, then again with a little room tone in its place. Hide the waveform and play both versions for someone else. Ask them where the speaker sounded rushed. That’s usually a better way to explain the value of a pause than pointing at the screen.
+
+</details>
+
+## In development · Pro Tools vocal prep
+
+I’m testing an AI-assisted workflow for stacked background vocals. The lead guides the timing, but each harmony needs its own tuned pitch reference. I’m working one group at a time so I can hear what the alignment is doing to the blend before I commit the edits.
