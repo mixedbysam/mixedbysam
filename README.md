@@ -12,18 +12,20 @@ As an adjunct professor at Nazareth, I teach students how to record, edit and mi
 
 **Music** · My Dolby Atmos work includes tracks from *The Best of Nickelback, Vol. 1* and Daughtry’s “Artificial.” I also have an engineering credit on Chaka Khan’s “Cool You Down” featuring Sia. Other credits include Lou Gramm and Snoop Dogg.
 
-## Listen · The final mix, in 18 seconds
+## Listen · One script, three passes
 
-**0:00 Original timing + added hum**　 /　 **0:09 Cleaned and tightened**
+**0:00** Added hum · **0:09** Cleaned and tightened · **0:18** Conversational retake
 
-https://github.com/user-attachments/assets/7690548b-f7a3-4b2c-a4b3-d0e65275381a
+https://github.com/user-attachments/assets/9d0e5a01-f19a-4bef-87a6-3135f0e64f7c
 
-Listen to the space after “mix” and then after “final.” The first pause slows the story down. The second gives the joke a chance to land.
+At 0:09, listen to the shorter pause after “mix.” At 0:18, listen to the breath after “engineer” and the way the narrator leans into “sixty.” The idea was to make it sound like she was telling a friend what happened in the studio.
 
 <details>
 <summary><strong>How the comparison was made</strong></summary>
 
-This is a controlled demo made with AI-generated narration and automated editing. Both passes use the same take at the same speech gain. The first adds simulated electrical hum. The second applies narrow notch filters at 60 and 120 Hz to that noisy recording and trims 720 milliseconds from the gap after “mix.” The pause before “Inside” stays intact.
+This is a controlled demo made with AI-generated narration and automated editing. The first two passes use the same take at the same speech gain. The first adds simulated electrical hum. The second applies narrow notch filters at 60 and 120 Hz to that noisy recording and trims 720 milliseconds from the gap after “mix.” The pause before “Inside” stays intact.
+
+The third pass is a fresh AI performance using the same voice and script. The direction was to tell the story with a hint of amusement and let the disbelief come through on “sixty.” The two clean versions are matched for integrated loudness.
 
 **Transcript** · I asked the engineer if we could hear one more version of the mix. He opened a folder called final. Inside were sixty more folders.
 
